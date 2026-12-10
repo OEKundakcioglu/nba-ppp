@@ -1,11 +1,23 @@
 # NBA Player Participation Reforms and Star Availability
 
-**Current analysis:** November 2026 cadence-harmonized panel with the star-definition correction (scientific-v2)
+**Current analysis (used in the paper):** November 2026 cadence-harmonized panel with the star-definition correction (scientific-v2)
 **Previous manuscript version:** October 25, 2026 (historical)
 **Historical analysis freeze:** August 12, 2026
 **Seasons:** 2020–21 through 2025–26 (regular season)
 
 This repository examines changes in star-player absence onset, national-TV exposure, home/road absences, injury-report wording, and absence timing around the NBA's 2023 participation reforms. The Player Participation Policy, 65-game awards threshold, and NBA Cup began together; these observational comparisons **do not isolate the causal effect of the PPP** or establish that individual injury reports were misleading.
+
+## Start here
+
+| If you want to… | Go to |
+| --- | --- |
+| See which results the paper reports | The **scientific-v2** row of the version table below (+3.06 pp, p = .019) and [OCTOBER_SCIENTIFIC_V2_2026-11-15.md](documentation/OCTOBER_SCIENTIFIC_V2_2026-11-15.md); evidence files are in `validation/october_scientific_v2_2026-11-15/` |
+| Rebuild the scientific-v2 panel and models | `scripts/data_rebuild/reproduce_october_scientific_v2.py` (needs the private input bundle described in the same document; run on Linux x86-64) |
+| Use the public panel | `data_intermediate/player_team_game_harmonized_cadence.csv.gz` is the frozen version; scientific-v2 differs from it only in 49 star flags on report-only rows and in the corrected dates, linked reports and covariates of two February 2022 Toronto games |
+| Check the terms for the data | [DATA_STATEMENT.md](DATA_STATEMENT.md) |
+| Follow the version history and audits | The table below and the [November 2026 audit README](documentation/NOVEMBER_2026_AUDIT_README.md) |
+
+This repository was published from [`OEKundakcioglu/nba-ppp-star-availability`](https://github.com/OEKundakcioglu/nba-ppp-star-availability). Commit SHAs cited in the evidence documents, and in [COMMIT_SHA_MAP.md](documentation/COMMIT_SHA_MAP.md), refer to that repository's history, which also holds the pinned commit `0bd713d` used by CI. Links to `github.com/ahmetcopur/nba-load-management-ppp` point to the earlier development repository, which is private; its contents are available on request.
 
 ## Which October dataset version? Read this first
 
@@ -35,7 +47,7 @@ The **August 12 freeze is not replaced**. Original `results/FINAL_RESULTS_TABLE.
 
 ## Documentation index
 
-See **[Documentation version guide](documentation/README.md)** for the current October manuscript and results, verification evidence, and a clear distinction between the historical August freeze documents and later October research updates. The August freeze artifacts and root August SHA-256 manifest are preserved unchanged.
+See the **[documentation version guide](documentation/README.md)** for the historical October 25 manuscript and its results, verification evidence, and a clear distinction between the historical August freeze documents and later October research updates. The August freeze artifacts and root August SHA-256 manifest are preserved unchanged.
 
 ## October 2026 files
 
@@ -60,7 +72,7 @@ For every archived rerun, see `documentation/OCTOBER_2026_REPRODUCIBILITY.md`. R
 
 ## Data and provenance scope
 
-This is **analysis-ready reproducibility**, not a full raw NBA injury-report PDF / official box-score JSON mirror. The cadence-selected main input is `data_intermediate/player_team_game_harmonized_cadence.csv.gz` (248,778 player–team–games, 180,664 onset-risk observations, 12,731 onsets). `data_final/player_game_panel_analysis_ready.csv.gz` provides historical player-star classifications for an alternative All-Star-only analysis. The underlying input archives also appear in `packages/01_analysis_ready_panel.zip` and `packages/06_cadence_harmonized_identification.zip`.
+This is **analysis-ready reproducibility**, not a full raw NBA injury-report PDF / official box-score JSON mirror. The public cadence-selected panel is `data_intermediate/player_team_game_harmonized_cadence.csv.gz` (248,778 player–team–games, 180,664 onset-risk observations, 12,731 onsets), the frozen version; the scientific-v2 panel used in the paper has 12,729 onsets and is rebuilt as described above. `data_final/player_game_panel_analysis_ready.csv.gz` provides historical player-star classifications for an alternative All-Star-only analysis. The underlying input archives also appear in `packages/01_analysis_ready_panel.zip` and `packages/06_cadence_harmonized_identification.zip`.
 
 The public injury-label analysis uses historical latest-pre-tip extraction rather than the main October cadence panel. The original September 2026 human-coder worksheets, manual and scoring script have now been recovered: see `validation/independent_human_coding_2026_09/`. Recomputed agreement is 260/300 (86.7%; Cohen's κ = 0.835); independence was researcher-confirmed and cannot be proved from worksheet bytes. See `documentation/SOURCE_AND_HUMAN_CODING_EXTENSION_2026-10-29.md`.
 

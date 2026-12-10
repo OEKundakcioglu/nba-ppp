@@ -1,16 +1,18 @@
 # Research repository documentation — version guide
 
-**Index updated:** October 29, 2026
+**Index updated:** October 29, 2026 (current-version note added December 2026)
 
-**Current manuscript:** October 25, 2026 (method-audited version)
+**Current analysis:** November 2026 scientific-v2 panel (+3.06 pp, p = .019), described in the [root README](../README.md) and [OCTOBER_SCIENTIFIC_V2_2026-11-15.md](OCTOBER_SCIENTIFIC_V2_2026-11-15.md).
+
+**October 25, 2026 manuscript:** historical version, indexed below. This page's October 29 text is preserved unchanged in [`previous_october_release/documentation__README_2026-10-29.md`](previous_october_release/documentation__README_2026-10-29.md).
 
 **Historical analysis freeze:** August 12, 2026 (with an August 13 README clarification)
 
-This page identifies the **current** results and verification records without modifying any historical August analysis files. Older documents remain accessible as versioned evidence, not as current instructions for quoting the October manuscript.
+This page indexes the October 25, 2026 manuscript and its verification records, which are now historical, without modifying any historical August analysis files. Older documents remain accessible as versioned evidence.
 
-## Current manuscript and numerical results
+## October 25, 2026 manuscript and numerical results (historical)
 
-| Purpose | Authoritative current artifact |
+| Purpose | Artifact |
 | --- | --- |
 | Paper | [`manuscript/october_2026/`](../manuscript/october_2026/) — audited PDF, `main.tex`, and figures |
 | Headline DDD | [`results/october_2026/manuscript_estimates.csv`](../results/october_2026/manuscript_estimates.csv) |
@@ -23,7 +25,7 @@ The **October main** estimate is **+2.63 percentage points** (95% CI +0.05 to +5
 
 ## Later verification and source provenance
 
-| Topic | Current evidence and qualification |
+| Topic | Evidence and qualification |
 | --- | --- |
 | Human-coder agreement | [`validation/independent_human_coding_2026_09/`](../validation/independent_human_coding_2026_09/) includes original worksheets and scoring code: 260/300 agreement (86.7%), Cohen's κ = 0.835. Researcher-confirmed independence cannot be independently established from files; this is *development-sample* inter-rater agreement, not held-out accuracy. |
 | Historical report and box-score lineage | [`provenance/historical_sources/`](../provenance/historical_sources/) inventories 27,755 saved PDF objects and maps 7,230 games; those counts are metadata-supported. Raw source PDF bytes and original box-score JSON files are **not mirrored** in Git. |
