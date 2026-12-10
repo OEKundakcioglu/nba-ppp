@@ -1,0 +1,23 @@
+tree cd1f1d162ef81a0f1bb9712e3360102b95dc92f1
+parent 6b65e043eab874a53b1b758af3bff1e83ee38749
+author Ahmet Mete Çopur <ahmete.copur@gmail.com> 1793303625 +0300
+committer GitHub <noreply@github.com> 1793303625 +0300
+gpgsig -----BEGIN PGP SIGNATURE-----
+ 
+ wsFcBAABCAAQBQJq46RJCRC1aQ7uu5UhlAAAdDEQAG5NTtan07IciIbzmw2zdd45
+ Zty+3v3em3WIVCUKJnrkqIg5GgJNowphvjYt4A5lUGIUL80Y/OAW4uInuTRJj2Zs
+ 3Fhc6L9UEv8fslwZNO+xGTcN1yuuHASEaau01d3bK4BuuIvj8Q5NsIVxw6KGT866
+ DJBie7tbTDGkgbIbeLUO4HaYDjcqgqjnEQrLRtMSDAlClJQCztxGLdiFM178fsk5
+ 6AtS7ptmQajKAHj4VNc+F8JjIusPHrRnkyemN+IiUWVsk8AZepXHMRD9gafo9JBM
+ 0agMkgn5sjWI/A+yiU1H0EUD2FY0tkYwBEmYP+l0CCm/+eLBsKPM/ClvwlvxdxeW
+ aED5kb+VDdcyzKsD8EgaqBLZn9//CX0cWIxp9xi6SV9k5ouX6CQqFhj6pAaHAeql
+ aq6jNygKl2qaOgy2vPJ/+hVgXxyOU3Ixu+Cz7nmBnsCQJMnUv9GbFwOKI2FvG9fP
+ zpEWALkUMAjk5Y6uW+vl7vTN1a0QfrWftiwjnjry4hE1MT8mBCTkGIs+wOZcQjbn
+ HYq27+E9Nd+EFhA73e3LEzCLtF8Uf4taQisiwxm50MPZdFH+qRQzx932v92vwCuB
+ nJAYbqQBMtPh2BU3X4nINRziO7LvX0ncwf6tz5Bw0WHRIpN5lNLRVIAQ2tYgr1rS
+ rT+z8wG065oKbBb3c1wN
+ =Hb+y
+ -----END PGP SIGNATURE-----
+ 
+
+Add current documentation index and mark August notes historical (#6)

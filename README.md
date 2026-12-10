@@ -17,7 +17,7 @@ This repository examines changes in star-player absence onset, national-TV expos
 | Check the terms for the data | [DATA_STATEMENT.md](DATA_STATEMENT.md) |
 | Follow the version history and audits | The table below and the [November 2026 audit README](documentation/NOVEMBER_2026_AUDIT_README.md) |
 
-This repository was published from [`OEKundakcioglu/nba-ppp-star-availability`](https://github.com/OEKundakcioglu/nba-ppp-star-availability). Commit SHAs cited in the evidence documents, and in [COMMIT_SHA_MAP.md](documentation/COMMIT_SHA_MAP.md), refer to that repository's history, which also holds the pinned commit `0bd713d` used by CI. Links to `github.com/ahmetcopur/nba-load-management-ppp` point to the earlier development repository, which is private; its contents are available on request.
+Commit SHAs cited in the evidence documents, and in [COMMIT_SHA_MAP.md](documentation/COMMIT_SHA_MAP.md), refer to the project's development history. That history is kept in private repositories (`OEKundakcioglu/nba-ppp-star-availability` and `ahmetcopur/nba-load-management-ppp`) and is available on request, so links into them will not open for other readers. The original October release commit `0bd713d`, which several CI checks run against, is rebuilt exactly from this repository's files by `scripts/data_rebuild/rebuild_october_release_commit.py`; see [provenance/october_2026_release_0bd713d/](provenance/october_2026_release_0bd713d/README.md).
 
 ## Which October dataset version? Read this first
 
