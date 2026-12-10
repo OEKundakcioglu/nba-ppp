@@ -259,10 +259,7 @@ jobs:
             --candidate data_intermediate/player_team_game_harmonized_cadence.csv.gz
       - name: Validate real published game-source lineage (7,230 games)
         run: |
-          git init "$RUNNER_TEMP/nba_shared"
-          git -C "$RUNNER_TEMP/nba_shared" remote add origin https://github.com/OEKundakcioglu/nba-ppp-star-availability.git
-          git -C "$RUNNER_TEMP/nba_shared" fetch --depth 1 origin 0bd713d97e8d519df5700ef473da34aba4495223
-          git -C "$RUNNER_TEMP/nba_shared" checkout --detach FETCH_HEAD
+          python scripts/data_rebuild/rebuild_october_release_commit.py "$RUNNER_TEMP/nba_shared"
           test "$(git -C "$RUNNER_TEMP/nba_shared" rev-parse HEAD)" = "0bd713d97e8d519df5700ef473da34aba4495223"
           python scripts/data_rebuild/build_source_lineage.py \
             --source "$RUNNER_TEMP/nba_shared/provenance/historical_sources"
@@ -436,12 +433,9 @@ jobs:
           cache: pip
       - name: Install immutable October release dependencies
         run: python -m pip install -r requirements-october-lock.txt
-      - name: Fetch exact shared October source commit
+      - name: Rebuild original release commit 0bd713d from this repository
         run: |
-          git init "$RUNNER_TEMP/nba_shared"
-          git -C "$RUNNER_TEMP/nba_shared" remote add origin https://github.com/OEKundakcioglu/nba-ppp-star-availability.git
-          git -C "$RUNNER_TEMP/nba_shared" fetch --depth 1 origin 0bd713d97e8d519df5700ef473da34aba4495223
-          git -C "$RUNNER_TEMP/nba_shared" checkout --detach FETCH_HEAD
+          python scripts/data_rebuild/rebuild_october_release_commit.py "$RUNNER_TEMP/nba_shared"
           test "$(git -C "$RUNNER_TEMP/nba_shared" rev-parse HEAD)" = "0bd713d97e8d519df5700ef473da34aba4495223"
       - name: Verify the full public October panel is byte-identical to the actual original-PDF-source regenerated panel
         run: |
@@ -512,12 +506,9 @@ jobs:
           cache: pip
       - name: Install exact August archived modeling dependencies
         run: python -m pip install -r requirements-october-lock.txt
-      - name: Fetch immutable shared source
+      - name: Rebuild original release commit 0bd713d from this repository
         run: |
-          git init "$RUNNER_TEMP/nba_category_shared"
-          git -C "$RUNNER_TEMP/nba_category_shared" remote add origin https://github.com/OEKundakcioglu/nba-ppp-star-availability.git
-          git -C "$RUNNER_TEMP/nba_category_shared" fetch --depth 1 origin 0bd713d97e8d519df5700ef473da34aba4495223
-          git -C "$RUNNER_TEMP/nba_category_shared" checkout --detach FETCH_HEAD
+          python scripts/data_rebuild/rebuild_october_release_commit.py "$RUNNER_TEMP/nba_category_shared"
       - name: Execute unchanged published category FDR executable and verify all 8 frozen anchors
         run: |
           python scripts/data_rebuild/run_august_category_fdr_from_release.py \
@@ -545,12 +536,9 @@ jobs:
           cache: pip
       - name: Install original August analysis dependencies
         run: python -m pip install -r requirements-october-lock.txt
-      - name: Fetch exact immutable shared original release
+      - name: Rebuild original release commit 0bd713d from this repository
         run: |
-          git init "$RUNNER_TEMP/nba_heterogeneity_shared"
-          git -C "$RUNNER_TEMP/nba_heterogeneity_shared" remote add origin https://github.com/OEKundakcioglu/nba-ppp-star-availability.git
-          git -C "$RUNNER_TEMP/nba_heterogeneity_shared" fetch --depth 1 origin 0bd713d97e8d519df5700ef473da34aba4495223
-          git -C "$RUNNER_TEMP/nba_heterogeneity_shared" checkout --detach FETCH_HEAD
+          python scripts/data_rebuild/rebuild_october_release_commit.py "$RUNNER_TEMP/nba_heterogeneity_shared"
       - name: Independently execute eight frozen predeclared heterogeneity models and verify archive
         run: |
           OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python \
@@ -579,12 +567,9 @@ jobs:
           cache: pip
       - name: Install pinned August published analysis environment
         run: python -m pip install -r requirements-october-lock.txt
-      - name: Fetch immutable original research source and Stage05 archive
+      - name: Rebuild original release commit 0bd713d from this repository
         run: |
-          git init "$RUNNER_TEMP/nba_prior_event_shared"
-          git -C "$RUNNER_TEMP/nba_prior_event_shared" remote add origin https://github.com/OEKundakcioglu/nba-ppp-star-availability.git
-          git -C "$RUNNER_TEMP/nba_prior_event_shared" fetch --depth 1 origin 0bd713d97e8d519df5700ef473da34aba4495223
-          git -C "$RUNNER_TEMP/nba_prior_event_shared" checkout --detach FETCH_HEAD
+          python scripts/data_rebuild/rebuild_october_release_commit.py "$RUNNER_TEMP/nba_prior_event_shared"
       - name: Replay released event study and fake PPP policy dates against original ZIP outputs
         run: |
           OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python \
@@ -615,12 +600,9 @@ jobs:
         run: |
           python -m pip install -r requirements-october-lock.txt
           python -m pip install PyMuPDF==1.26.7
-      - name: Fetch immutable shared source
+      - name: Rebuild original release commit 0bd713d from this repository
         run: |
-          git init "$RUNNER_TEMP/nba_suite_shared"
-          git -C "$RUNNER_TEMP/nba_suite_shared" remote add origin https://github.com/OEKundakcioglu/nba-ppp-star-availability.git
-          git -C "$RUNNER_TEMP/nba_suite_shared" fetch --depth 1 origin 0bd713d97e8d519df5700ef473da34aba4495223
-          git -C "$RUNNER_TEMP/nba_suite_shared" checkout --detach FETCH_HEAD
+          python scripts/data_rebuild/rebuild_october_release_commit.py "$RUNNER_TEMP/nba_suite_shared"
       - name: Execute original scripts and require every archived table to reproduce
         run: |
           OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python \
